@@ -1,0 +1,54 @@
+@media(max-width:700px){
+body.portfolio-home{overflow-x:hidden;--mobile-gutter:clamp(20px,6vw,30px)}
+body.portfolio-home .site-header{height:70px;padding-inline:var(--mobile-gutter)}
+body.portfolio-home .hero{padding:104px var(--mobile-gutter) 38px;gap:34px;min-height:0}
+body.portfolio-home .hero-collage{width:100%;max-width:350px;gap:12px}
+body.portfolio-home .hero-copy{gap:16px;width:100%;max-width:100%}
+body.portfolio-home .hero-copy .eyebrow{font-size:10px;max-width:100%;line-height:1.6}
+body.portfolio-home .hero-copy h1{font-size:clamp(30px,8.1vw,56px);line-height:1.09;letter-spacing:-.075em}
+body.portfolio-home .hero-lede{font-size:15px;line-height:1.65;max-width:320px}
+body.portfolio-home .hero-copy .actions{gap:22px;margin:3px 0 2px;flex-wrap:wrap}
+body.portfolio-home .hero-copy .btn{font-size:11px;padding:10px 0;min-height:44px;display:inline-flex;align-items:center}
+body.portfolio-home .hero-credit{font-size:9px;margin-top:0;line-height:1.5}
+body.portfolio-home .artist-credit{padding:34px var(--mobile-gutter) 38px;border-top:1px solid #c9c5be}
+body.portfolio-home .artist-credit .eyebrow{font-size:10px;margin-bottom:18px;line-height:1.55}
+body.portfolio-home .artist-names{gap:14px 20px;line-height:1.4}
+body.portfolio-home .artist-names span{font-size:16px;line-height:1.25}
+body.portfolio-home .credit-note{line-height:1.6;margin-top:20px;font-size:12px}
+body.portfolio-home .editorial-work{padding:58px var(--mobile-gutter) 54px}
+body.portfolio-home .editorial-head{gap:16px;margin-bottom:26px}
+body.portfolio-home .editorial-head h2{font-size:clamp(32px,9vw,52px);line-height:1.06;margin-top:12px}
+body.portfolio-home .editorial-head>p{font-size:13px;line-height:1.75;max-width:none}
+body.portfolio-home .editorial-grid{gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+body.portfolio-home .editorial-grid .editorial-card:nth-child(n){aspect-ratio:4/5;min-width:0}
+body.portfolio-home .editorial-card>div{inset:auto 12px 13px}
+body.portfolio-home .editorial-card h3{font-size:clamp(15px,4.1vw,23px);line-height:1.16;overflow-wrap:normal;margin:8px 0 12px}
+body.portfolio-home .editorial-card small,body.portfolio-home .editorial-card span{font-size:9px;line-height:1.35;display:block;letter-spacing:.025em}
+body.portfolio-home .editorial-grid .editorial-service .service-art{width:35%;max-width:72px;inset:9% 8% auto auto}
+body.portfolio-home .editorial-grid .editorial-service .service-copy{padding:12px}
+body.portfolio-home .editorial-grid .editorial-service .service-copy h3{font-size:clamp(14px,3.9vw,22px);line-height:1.15;overflow-wrap:normal}
+body.portfolio-home .archive-preview{border-top:1px solid #c9c5be;padding-top:34px}
+body.portfolio-home .archive-title{padding:0 var(--mobile-gutter) 24px;display:grid;gap:12px}
+body.portfolio-home .archive-title h2{font-size:30px;line-height:1.1}
+body.portfolio-home .photo-strip{padding:0 var(--mobile-gutter) 52px;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+body.portfolio-home .brand-local-feature>div,body.portfolio-home .tour-copy{padding:48px var(--mobile-gutter)}
+body.portfolio-home .brand-local-feature h2,body.portfolio-home .tour-copy h2{font-size:34px;line-height:1.13}
+body.portfolio-home .brand-local-feature p:not(.eyebrow),body.portfolio-home .tour-copy>p:not(.eyebrow){font-size:15px;line-height:1.7}
+body.portfolio-home .tour-copy .actions{gap:12px;flex-wrap:wrap}
+body.portfolio-home .section,body.portfolio-home .pricing,body.portfolio-home .process,body.portfolio-home .about,body.portfolio-home .contact{padding:52px var(--mobile-gutter);gap:26px;grid-template-columns:minmax(0,1fr)}
+body.portfolio-home .services h2,body.portfolio-home .pricing h2,body.portfolio-home .process h2,body.portfolio-home .about h2,body.portfolio-home .contact h2{font-size:clamp(30px,8vw,48px);line-height:1.12;overflow-wrap:break-word}
+body.portfolio-home .service-list,body.portfolio-home .pricing-grid,body.portfolio-home .process-grid{gap:18px;grid-template-columns:minmax(0,1fr)}
+body.portfolio-home .service-link{padding-block:20px;gap:10px}
+body.portfolio-home .service-link h3{font-size:18px;line-height:1.25}
+body.portfolio-home .pricing-card,body.portfolio-home .process-grid article{padding:24px 20px}
+body.portfolio-home .pricing-card li{padding-block:14px}
+body.portfolio-home .pricing-row{gap:12px;flex-wrap:wrap}
+body.portfolio-home .pricing-card li p,body.portfolio-home .process-grid p,body.portfolio-home .about-copy p,body.portfolio-home .contact-panel>p{line-height:1.7}
+body.portfolio-home .about-meta{gap:14px;flex-wrap:wrap}
+body.portfolio-home .contact-form .form-row{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+body.portfolio-home .contact-form{display:grid;gap:14px}
+body.portfolio-home .contact-form input,body.portfolio-home .contact-form select,body.portfolio-home .contact-form textarea{font-size:16px;min-width:0;width:100%;min-height:48px}
+body.portfolio-home .contact-form .actions{display:grid;grid-template-columns:1fr;gap:12px}
+body.portfolio-home .contact-card{padding:24px;overflow-wrap:anywhere}
+body.portfolio-home footer{padding:30px var(--mobile-gutter);gap:12px}
+}
