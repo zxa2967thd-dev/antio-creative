@@ -72,7 +72,7 @@ contactForm?.addEventListener('submit',async(event)=>{
       throw new Error(result.message||'Submission failed');
     }
   }catch(err){
-    formStatus.textContent='Something went wrong. Please email Zacharyantaya@gmail.com directly.';
+    formStatus.textContent='Something went wrong. Please email zackantayamedia@gmail.com directly.';
     formStatus.classList.add('error');
   }finally{
     submitBtn.disabled=false;
