@@ -66,6 +66,42 @@ body.portfolio-home{--paper:#f4f2ed;--cream:#ebe8e1;--ink:#20201f;--yellow:#c91e
 .portfolio-home .brand-local-feature,.portfolio-home .services,.portfolio-home .pricing,.portfolio-home .process,.portfolio-home .contact{background:#f4f2ed;color:#252525;border-color:#c9c5be}.portfolio-home .brand-local-feature>div+div{border-color:#c9c5be}.portfolio-home .brand-local-feature p:not(.eyebrow),.portfolio-home .service-list p,.portfolio-home .pricing-heading p,.portfolio-home .pricing-card li p,.portfolio-home .pricing-note,.portfolio-home .process p{color:#444}.portfolio-home .brand-local-feature h2,.portfolio-home .brand-local-feature h2 span,.portfolio-home .brand-local-feature .eyebrow,.portfolio-home .pricing-row strong,.portfolio-home .service-list span{color:#c91e25}
 .portfolio-home .pricing-card,.portfolio-home .process-grid article,.portfolio-home .contact-card{background:#ebe8e1;color:#252525;border:1px solid #c9c5be;border-radius:0}.portfolio-home .contact-form input,.portfolio-home .contact-form select,.portfolio-home .contact-form textarea{background:#fff;color:#222;border:1px solid #bcb8b1}.portfolio-home .contact-form .hp-field{display:none}.portfolio-home .contact h2{color:#c91e25}.portfolio-home footer{background:#f4f2ed;color:#a51a20;border-top:1px solid #c9c5be}.portfolio-home footer img{filter:brightness(0) saturate(100%) invert(19%) sepia(93%) saturate(3500%) hue-rotate(345deg)}.portfolio-home a:focus-visible,.portfolio-home button:focus-visible{outline-color:#c91e25}
 @media(max-width:700px){.portfolio-home .hero{min-height:710px;padding:105px 6vw 25px}.hero-collage{inset:80px 0 40px}.hero-collage img:nth-child(n){width:23%;height:15%}.hero-collage img:nth-child(3),.hero-collage img:nth-child(4){top:58%;width:17%;height:13%;opacity:.75}.hero-collage img:nth-child(5),.hero-collage img:nth-child(6){bottom:6%}.portfolio-home .hero-copy h1{font-size:clamp(40px,12vw,72px)}.portfolio-home .editorial-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.portfolio-home .editorial-card:nth-child(4),.portfolio-home .editorial-card:nth-child(6){grid-column:auto;aspect-ratio:1.12}.portfolio-home .editorial-card>div{inset:auto 9px 10px}.portfolio-home .editorial-card small,.portfolio-home .editorial-card span{font-size:9px}.portfolio-home .hero-copy .actions{justify-content:center}}
+
+/* Revised editorial composition: no text over collage images on narrow screens. */
+.portfolio-home .menu-toggle{color:#a51a20!important;border-color:#a51a20!important}
+.portfolio-home .hero{position:relative;min-height:0;height:auto;display:flex;flex-direction:column;align-items:center;padding:112px 6vw 24px;gap:20px}
+.portfolio-home .hero-collage{position:relative;inset:auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;width:min(100%,960px);pointer-events:auto;align-items:center}
+.portfolio-home .hero-collage img:nth-child(n){position:static;width:100%;height:auto;aspect-ratio:1.45;object-fit:cover;border:0;opacity:1;transform:none;filter:none}
+.portfolio-home .hero-collage img:nth-child(odd){filter:grayscale(1);transform:translateY(8px) rotate(-2deg)}
+.portfolio-home .hero-collage img:nth-child(even){transform:translateY(-5px) rotate(2deg)}
+.portfolio-home .hero-copy{flex:0 0 auto;max-width:900px;gap:12px}
+.portfolio-home .hero-copy h1{font-size:clamp(38px,6.8vw,95px);line-height:1.02;letter-spacing:-.07em;margin:0;background:none}
+.portfolio-home .hero-copy .eyebrow{background:none;padding:0;font-size:10px;line-height:1.4}
+.portfolio-home .hero-lede{background:none;padding:0;max-width:530px;font-size:15px}
+.portfolio-home .hero-copy .actions{margin:4px 0 0;gap:20px;justify-content:center}
+.portfolio-home .hero-copy .btn{background:none;color:#a51a20;border:0;border-bottom:1px solid #a51a20;border-radius:0;padding:8px 0;min-height:0;font-size:12px}
+.portfolio-home .hero-credit{margin-top:4px;font-size:10px}
+.portfolio-home .hero-bottom{margin-top:4px}
+.portfolio-home .photo-strip{padding:0 7vw 65px;background:#f4f2ed;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.portfolio-home .photo-strip img{display:block;width:100%;aspect-ratio:1.1;object-fit:cover}
+.portfolio-home .photo-strip img:nth-child(3n+1){filter:grayscale(1)}
+@media(max-width:700px){
+.portfolio-home .hero{padding:90px 5vw 22px;gap:19px;min-height:0}
+.portfolio-home .hero-collage{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;width:92%}
+.portfolio-home .hero-collage img:nth-child(n){aspect-ratio:1.2}
+.portfolio-home .hero-collage img:nth-child(4),.portfolio-home .hero-collage img:nth-child(5){display:none}
+.portfolio-home .hero-copy{gap:10px}
+.portfolio-home .hero-copy h1{font-size:clamp(30px,8.4vw,58px);line-height:1.04;letter-spacing:-.07em}
+.portfolio-home .hero-lede{font-size:13px;line-height:1.45;max-width:290px}
+.portfolio-home .hero-copy .eyebrow{font-size:9px;max-width:280px}
+.portfolio-home .hero-copy .actions{gap:20px;margin:0}
+.portfolio-home .hero-copy .btn{font-size:10px;padding:7px 0;white-space:nowrap}
+.portfolio-home .hero-credit{font-size:8px;gap:6px}
+.portfolio-home .artist-credit{padding:22px 5vw}
+.portfolio-home .artist-names span{font-size:15px}
+.portfolio-home .editorial-work{padding:40px 5vw 15px}
+.portfolio-home .photo-strip{padding:0 5vw 40px;grid-template-columns:repeat(2,minmax(0,1fr))}
+}
 </style>
 <script type="application/ld+json">
   {
@@ -101,10 +137,10 @@ body.portfolio-home{--paper:#f4f2ed;--cream:#ebe8e1;--ink:#20201f;--yellow:#c91e
 <main id="main">
 <section aria-labelledby="hero-title" class="hero">
 <div class="hero-media"><img alt="Sommer Ray during a live DJ performance, photographed by Antio Creative" fetchpriority="high" src="assets/images/sommer-hero.webp"/></div><div class="hero-wash"></div>
-<div class="hero-collage" aria-hidden="true"><img src="assets/images/concert-dababy-profile.webp" alt=""/><img src="assets/images/sommer-action.webp" alt=""/><img src="assets/images/nightlife-dj-action.webp" alt=""/><img src="assets/images/concert-performer-back.webp" alt=""/><img src="assets/images/concert-guitar.webp" alt=""/><img src="assets/images/concert-dj-crowd.webp" alt=""/></div><div class="hero-copy"><p class="eyebrow">Independent creative studio / Metro Detroit · Available nationwide</p>
-<h1 id="hero-title">FEEL THE<br/>NOISE.<br/><span>KEEP THE MOMENT.</span></h1><p class="hero-lede">Touring and live music photography. Brand campaigns. Social media that makes local businesses impossible to ignore.</p>
-<div class="actions"><a class="btn btn-primary" href="#work">Explore the work ↘</a><a class="btn btn-secondary" href="#contact">Book Antio Creative ↗</a></div></div>
-<div class="hero-badge">Music · Brands · Social Media</div>
+<div class="hero-collage " aria-hidden="true"><img src="assets/images/concert-dababy-profile.webp" alt="" decoding="async"/><img src="assets/images/sommer-action.webp" alt="" decoding="async"/><img src="assets/images/nightlife-dj-action.webp" alt="" decoding="async"/><img src="assets/images/concert-performer-back.webp" alt="" decoding="async"/><img src="assets/images/concert-guitar.webp" alt="" decoding="async"/></div><div class="hero-copy"><p class="eyebrow">Zachary Antaya / Touring photographer / Detroit</p>
+<h1 id="hero-title">FEEL THE NOISE.<br/><span>KEEP THE MOMENT.</span></h1><p class="hero-lede">Live music. Life on the road. Creative work for artists and brands.</p>
+<div class="actions"><a class="btn btn-primary" href="#work">View portfolio ↘</a><a class="btn btn-secondary" href="#contact">Book a shoot ↗</a></div></div>
+<div class="hero-collage hero-bottom" aria-hidden="true"><img src="assets/images/concert-dj-crowd.webp" alt="" decoding="async"/><img src="assets/images/concert-dababy-stage.webp" alt="" decoding="async"/><img src="assets/images/nightlife-dj-outdoor-mixer-bw.webp" alt="" decoding="async"/><img src="assets/images/sommer-mix.webp" alt="" decoding="async"/><img src="assets/images/nightlife-motion.webp" alt="" decoding="async"/></div>
 <div class="hero-credit">From the Antio Creative archive <span>01 / 01</span></div>
 </section>
 <section class="artist-credit" aria-label="Selected photography experience">
@@ -121,7 +157,7 @@ body.portfolio-home{--paper:#f4f2ed;--cream:#ebe8e1;--ink:#20201f;--yellow:#c91e
 <a class="editorial-card" href="brands-products.html"><img src="assets/images/caamp.webp" alt="Selected brand and product photography" loading="lazy" decoding="async"/><div><small>04 / Commercial</small><h3>Brands &amp; products</h3><span>View gallery ↗</span></div></a>
 <a class="editorial-card" href="social-media.html"><img src="assets/images/social-media-showcase.webp" alt="Social media creative showcase" loading="lazy" decoding="async"/><div><small>05 / Digital content</small><h3>Social media management</h3><span>Explore service ↗</span></div></a>
 <a class="editorial-card" href="website-design.html"><img src="assets/images/website-design-showcase.webp" alt="Website design showcase" loading="lazy" decoding="async"/><div><small>06 / Digital experiences</small><h3>Website design</h3><span>Explore service ↗</span></div></a>
-</div></section>
+</div></section><div class="photo-strip" aria-label="More from the photography archive"><img src="assets/images/dababy-close.webp" alt="Antio Creative live music archive photograph 1" loading="lazy" decoding="async"/><img src="assets/images/concert-saxophone.webp" alt="Antio Creative live music archive photograph 2" loading="lazy" decoding="async"/><img src="assets/images/sommer-hero.webp" alt="Antio Creative live music archive photograph 3" loading="lazy" decoding="async"/><img src="assets/images/nightlife-dj-mixing.webp" alt="Antio Creative live music archive photograph 4" loading="lazy" decoding="async"/><img src="assets/images/concert-dababy-crowd.webp" alt="Antio Creative live music archive photograph 5" loading="lazy" decoding="async"/><img src="assets/images/nightlife-dj-toast.webp" alt="Antio Creative live music archive photograph 6" loading="lazy" decoding="async"/><img src="assets/images/concert-trombone.webp" alt="Antio Creative live music archive photograph 7" loading="lazy" decoding="async"/><img src="assets/images/nightlife-outdoor-dj.webp" alt="Antio Creative live music archive photograph 8" loading="lazy" decoding="async"/></div>
 <section class="brand-local-feature" aria-label="Brand photography and local business social media"><div><p class="eyebrow">Brand portfolio / Featured names</p><h2>Brands with a story<span>.</span></h2><p>Think Tank Photo · ZEAL Optics · CAMMP · Rapid Recharge</p><p>Product photography, lifestyle imagery, and creative built for campaigns, launches and social channels.</p><a class="btn btn-secondary" href="brands-products.html">Explore brand work ↗</a></div><div><p class="eyebrow">Metro Detroit / Ongoing creative</p><h2>Local business.<br/>Real content<span>.</span></h2><p>Social media management for restaurants, bars, venues and independent businesses. Original photography, reels, captions, scheduling and reporting, all in one place.</p><a class="btn btn-primary" href="social-media.html">Explore social media management ↗</a><p class="local-rate">Monthly management from $600.</p></div></section>
 <section class="tour-feature" aria-labelledby="tour-title"><div class="tour-photo"><img src="assets/images/concert-performer-back.webp" alt="A performer facing the audience at a live show" loading="lazy" decoding="async"/></div><div class="tour-copy"><p class="eyebrow">02 / On the road</p><h2 id="tour-title">Beyond the<br/>stage<span>.</span></h2><p>From touring with LUCØ to documenting live sets and nightlife, Antio Creative creates visual stories for artists, management teams, promoters and venues.</p><p>Performance photography, backstage moments, artist portraits, crowd coverage and social-ready recap content.</p><div class="actions"><a class="btn btn-primary" href="#contact">Tour &amp; event inquiries ↗</a><a class="btn btn-secondary" href="live-events.html">See live work</a></div></div></section>
 <section class="services section" id="services">
